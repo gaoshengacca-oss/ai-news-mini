@@ -1,20 +1,20 @@
 [
     {
-        "title": "光子芯片引领速度革命：百倍提速，未来已来",
-        "summary": "新型光子芯片实现100倍速度提升，但存在挑战。",
-        "article": "光子芯片的底层逻辑是通过光信号进行数据传输，相较于传统的电子芯片，光信号传输速度更快，功耗更低。这种新型芯片利用了光的全反射原理，使得光信号在芯片中高速传播，从而实现百倍的速度提升。这一突破对当前电子行业现状的颠覆性影响在于，它将极大地缩短数据处理时间，提高计算效率，为人工智能、大数据处理等领域带来革命性的变化。在未来，光子芯片的应用将改变普通人的生活，例如，智能设备将更加快速地响应用户指令，网络延迟将大幅降低，甚至可能带来全新的通信技术革命。",
-        "url": "https://www.youtube.com/watch?v=lTkRWrhfiRA"
+        "title": "史上最小操作系统Qwen3：24KB启动仅需74毫秒",
+        "summary": "一个仅24KB大小的操作系统，启动速度达到74毫秒，彻底颠覆了传统操作系统的性能极限。",
+        "article": "Qwen3操作系统采用了纯x86-64汇编语言编写，其核心逻辑在于精简代码和优化启动流程。它通过直接操作硬件，跳过了传统操作系统的许多冗余步骤，从而实现了极快的启动速度。这种底层逻辑的革新，不仅大幅提升了系统性能，还降低了内存和CPU的消耗。在当前行业现状中，Qwen3的出现对传统操作系统市场构成了颠覆性影响，迫使业界重新思考操作系统的设计理念。未来，Qwen3有望在嵌入式系统、物联网设备等领域得到广泛应用，为普通用户带来更加高效、便捷的计算体验。",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
     },
     {
-        "title": "机器人与人类同步步伐：未来医疗辅助新篇章",
-        "summary": "支持机器人与用户步伐同步，为医疗辅助带来革命。",
-        "article": "这种支持机器人通过传感器检测用户的步伐和动作，实时调整自身的运动，以保持与用户的同步。其底层逻辑在于利用先进的传感器技术和算法，实现对用户动作的精确捕捉和响应。这一技术对当前医疗辅助行业的颠覆性影响在于，它能够为行动不便的患者提供更加自然、舒适的辅助，提高他们的生活质量。在未来，这种机器人有望在家庭护理、康复训练等领域发挥重要作用，甚至可能成为人类日常生活的一部分。",
-        "url": "https://www.asahi.com/ajw/articles/17004201"
+        "title": "WebBrain：开源浏览器代理，为本地LLM提供强大支持",
+        "summary": "WebBrain开源浏览器代理，为本地LLM提供强大支持，标志着浏览器技术迈向智能化新时代。",
+        "article": "WebBrain通过集成Ollama和llama.cpp等本地LLM（大型语言模型），实现了对浏览器功能的扩展。其底层逻辑在于将LLM的强大能力与浏览器操作相结合，使用户能够在浏览网页的同时，享受到智能化的服务。这种技术的颠覆性影响在于，它打破了传统浏览器功能的局限，为用户提供了更加丰富、个性化的浏览体验。未来，WebBrain有望成为浏览器技术发展的新趋势，推动整个互联网行业向智能化、个性化方向发展。",
+        "url": "https://github.com/webbrain-one/webbrain"
     },
     {
-        "title": "纯汇编语言库LLM.asm：AI推理与训练的极致优化",
-        "summary": "纯汇编语言库LLM.asm，为AI推理与训练提供极致优化。",
-        "article": "LLM.asm是一个纯x86-64汇编语言编写的库，旨在为大型语言模型（LLM）的推理和训练提供极致的性能优化。其底层逻辑是通过汇编语言直接操作硬件，从而绕过高级编程语言的性能开销。这一技术对当前AI领域的颠覆性影响在于，它能够显著提高AI模型的推理速度和训练效率，降低能耗。在未来，LLM.asm的应用将推动AI技术的发展，使得AI应用更加广泛，例如，在自动驾驶、智能语音助手等领域将得到更快的应用。",
-        "url": "https://github.com/alesha-pro/llm.asm"
+        "title": "AI爱好者用24KB操作系统取代Linux：运行LLM速度提升54%",
+        "summary": "一位AI爱好者用24KB大小的操作系统取代Linux，运行LLM速度提升54%，展示了操作系统性能的极限。",
+        "article": "该AI爱好者通过使用Qwen3操作系统，成功将Linux系统替换，实现了对LLM（大型语言模型）的快速运行。Qwen3的底层逻辑在于其极简的设计和高效的启动速度，这使得它在处理LLM时表现出色。这一案例展示了操作系统性能的极限，同时也为业界提供了新的思路。在当前行业现状中，这一突破对操作系统和AI领域产生了深远影响。未来，类似的技术有望在更多领域得到应用，为普通用户带来更加高效、智能的计算体验。",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
     }
 ]

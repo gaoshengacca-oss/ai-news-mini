@@ -1,20 +1,20 @@
 [
     {
-        "title": "史上最小操作系统Qwen3：24KB启动仅需74毫秒",
-        "summary": "一个仅24KB大小的操作系统，启动速度达到74毫秒，彻底颠覆了传统操作系统的性能极限。",
-        "article": "Qwen3操作系统采用了纯x86-64汇编语言编写，其核心逻辑在于精简代码和优化启动流程。它通过直接操作硬件，跳过了传统操作系统的许多冗余步骤，从而实现了极快的启动速度。这种底层逻辑的革新，不仅大幅提升了系统性能，还降低了内存和CPU的消耗。在当前行业现状中，Qwen3的出现对传统操作系统市场构成了颠覆性影响，迫使业界重新思考操作系统的设计理念。未来，Qwen3有望在嵌入式系统、物联网设备等领域得到广泛应用，为普通用户带来更加高效、便捷的计算体验。",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+        "title": "量子加密技术突破：政府审查的终结者",
+        "summary": "后量子加密技术成功破解政府审查系统。",
+        "article": "后量子加密技术基于量子力学原理，通过量子纠缠和量子超密性等特性，实现了信息传输的绝对安全性。这种技术的工作原理是通过量子态的叠加和纠缠，使得任何试图窃听的行为都会被量子态破坏，从而暴露给发送者和接收者。这一技术的突破意味着传统的加密方法在量子计算机面前将变得不堪一击，对当前网络安全构成了颠覆性的挑战。未来，后量子加密技术有望成为保护信息安全的关键技术，彻底改变我们对于网络安全的认知和防护方式。",
+        "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
     },
     {
-        "title": "WebBrain：开源浏览器代理，为本地LLM提供强大支持",
-        "summary": "WebBrain开源浏览器代理，为本地LLM提供强大支持，标志着浏览器技术迈向智能化新时代。",
-        "article": "WebBrain通过集成Ollama和llama.cpp等本地LLM（大型语言模型），实现了对浏览器功能的扩展。其底层逻辑在于将LLM的强大能力与浏览器操作相结合，使用户能够在浏览网页的同时，享受到智能化的服务。这种技术的颠覆性影响在于，它打破了传统浏览器功能的局限，为用户提供了更加丰富、个性化的浏览体验。未来，WebBrain有望成为浏览器技术发展的新趋势，推动整个互联网行业向智能化、个性化方向发展。",
-        "url": "https://github.com/webbrain-one/webbrain"
+        "title": "人工智能新突破：AI开始承担思考负担",
+        "summary": "人工智能技术开始承担起人类思考的负担。",
+        "article": "人工智能的发展已经进入了一个新的阶段，即AI开始承担起人类思考的负担。这一技术的底层逻辑是通过深度学习、神经网络等算法，使AI能够模拟人类的认知过程，处理复杂的逻辑推理和决策问题。这一突破对当前行业现状的颠覆性影响在于，它将极大地提高生产效率，降低人力成本，并可能引发新一轮的技术革命。在未来，人工智能将不仅仅是一个工具，而是成为人类生活的一部分，改变我们的工作方式、生活方式甚至思维方式。",
+        "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking"
     },
     {
-        "title": "AI爱好者用24KB操作系统取代Linux：运行LLM速度提升54%",
-        "summary": "一位AI爱好者用24KB大小的操作系统取代Linux，运行LLM速度提升54%，展示了操作系统性能的极限。",
-        "article": "该AI爱好者通过使用Qwen3操作系统，成功将Linux系统替换，实现了对LLM（大型语言模型）的快速运行。Qwen3的底层逻辑在于其极简的设计和高效的启动速度，这使得它在处理LLM时表现出色。这一案例展示了操作系统性能的极限，同时也为业界提供了新的思路。在当前行业现状中，这一突破对操作系统和AI领域产生了深远影响。未来，类似的技术有望在更多领域得到应用，为普通用户带来更加高效、智能的计算体验。",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+        "title": "数据库技术革新：TulaDB引领高效数据处理新时代",
+        "summary": "TulaDB数据库技术革新，实现高效数据处理。",
+        "article": "TulaDB是一款创新的数据库技术，它通过引入持有、限制和幂等重试等机制，极大地提高了数据处理的效率和可靠性。其底层逻辑是通过优化数据库的内部结构和算法，减少数据处理的延迟和错误。这一技术的突破对当前行业现状的颠覆性影响在于，它使得大规模数据存储和处理变得更加高效和可靠。在未来，TulaDB有望成为数据处理领域的新标准，改变我们对于数据存储和处理的认知，推动大数据和人工智能技术的发展。",
+        "url": "https://tuladb.com/docs/quick-eval/"
     }
 ]

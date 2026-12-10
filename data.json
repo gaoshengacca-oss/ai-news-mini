@@ -1,20 +1,20 @@
 [
     {
-        "title": "量子计算新纪元：量子芯片实现量子比特数突破",
-        "summary": "量子芯片成功实现超过100个量子比特的稳定操控，标志着量子计算迈入新纪元。",
-        "article": "量子计算的核心在于量子比特（qubit），它能够同时表示0和1的状态，从而实现并行计算。传统的量子芯片由于受到量子退相干等问题的限制，难以实现大规模的量子比特操控。最新的量子芯片通过采用超导电路和量子纠错技术，成功实现了超过100个量子比特的稳定操控。这一突破意味着量子计算机在处理复杂问题时将具有超越传统计算机的巨大优势。目前，量子计算在密码破解、药物研发、材料科学等领域具有广泛的应用前景。随着量子比特数的增加，量子计算机的性能将得到进一步提升，有望在未来彻底改变我们对计算的理解和应用方式。",
-        "url": "https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+        "title": "突破性AI芯片：定制化芯片引领AI实验室新纪元",
+        "summary": "Broadcom推出定制化AI芯片，效率远超传统GPU。",
+        "article": "Broadcom推出的定制化AI芯片，其底层逻辑是通过优化硬件架构和软件算法，以实现更高的计算效率和更低的能耗。这种芯片专门针对AI工作负载进行设计，能够提供比传统GPU更快的处理速度和更低的延迟。在当前行业现状中，这一突破性技术颠覆了AI实验室对传统GPU的依赖，使得AI研究和开发更加高效和经济。未来，这种定制化AI芯片可能会被广泛应用于各种AI应用中，从自动驾驶到智能医疗，从而改变普通人的生活，使人工智能技术更加普及和高效。",
+        "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
     },
     {
-        "title": "AI图像生成技术革新：Autoencoder实现图像插值新突破",
-        "summary": "通过优化潜在空间，Autoencoder图像插值技术实现了前所未有的图像质量。",
-        "article": "Autoencoder是一种神经网络，它通过学习输入数据的特征来重建输入数据。在图像插值领域，Autoencoder通过学习图像的潜在空间，能够生成高质量的插值图像。最新的研究通过优化潜在空间，使得Autoencoder能够更好地捕捉图像的细节和纹理，从而实现更高的图像质量。这一突破不仅为图像处理领域带来了新的可能性，也为AI在图像生成、修复和增强等领域提供了新的工具。未来，随着技术的进一步发展，Autoencoder有望在医疗影像、卫星图像处理等领域发挥重要作用，为我们的生活带来更多便利。",
-        "url": "https://proceedings.mlr.press/v139/oring21a/oring21a.pdf"
+        "title": "P=NP难题重大突破：Nielsen和Semita的验证成果",
+        "summary": "Nielsen和Semita成功验证P=NP难题，标志着理论计算机科学的新里程碑。",
+        "article": "Nielsen和Semita的验证成果基于Lean证明系统，这是一种形式化验证工具，能够确保数学证明的准确性和可靠性。这一技术的底层逻辑是通过将数学证明转化为计算机程序，从而实现自动验证。在当前行业现状中，这一突破为理论计算机科学领域带来了颠覆性的影响，为解决复杂问题提供了新的思路和方法。未来，这一技术可能会被广泛应用于各个领域，从密码学到算法设计，从而改变普通人对计算复杂性的理解和应用。",
+        "url": "https://philpapers.org/archive/NIEPND.pdf"
     },
     {
-        "title": "WebGPU技术革新：跨平台高性能图形渲染成为现实",
-        "summary": "WebGPU技术使得跨平台高性能图形渲染成为可能，为Web应用带来全新体验。",
-        "article": "WebGPU是一种新的Web标准，它允许Web应用直接访问GPU硬件，从而实现高性能的图形渲染。传统的Web图形渲染技术如WebGL主要依赖于CPU，性能受限。WebGPU通过提供更接近底层硬件的接口，使得Web应用能够直接利用GPU的并行计算能力，从而实现更高的渲染性能。这一突破为Web应用带来了全新的可能性，例如在线游戏、虚拟现实和增强现实等领域。随着WebGPU技术的普及，Web应用将能够提供更加流畅、逼真的图形体验，进一步推动Web技术的发展和应用。",
-        "url": "https://wcandillon.dev/articles/webgpu-for-two-computers"
+        "title": "Scula：纯Rust 3D建模引擎，挑战头戴式Blender的霸主地位",
+        "summary": "Scula，一款基于Rust语言的3D建模引擎，以其高性能和轻量级特性，成为Blender的强大竞争对手。",
+        "article": "Scula是一款使用Rust语言编写的3D建模引擎，其底层逻辑是利用Rust的内存安全性和性能优势，实现高效的3D建模和渲染。在当前行业现状中，Scula的出现挑战了头戴式Blender的霸主地位，为3D建模领域带来了新的选择。未来，Scula可能会被广泛应用于游戏开发、电影制作等领域，从而改变普通人对3D建模工具的认知和使用方式，使3D建模技术更加普及和易用。",
+        "url": "https://github.com/wrong-nebula/sculta"
     }
 ]
